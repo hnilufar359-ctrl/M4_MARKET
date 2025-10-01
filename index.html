@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>M4 MARKET</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="logo">M4 MARKET</div>
+    <nav>
+      <input type="text" id="searchBox" placeholder="🔍 Qidiruv...">
+      <button id="loginBtn">Login</button>
+      <button id="cartBtn">🛒 Karzinka (<span id="cartCount">0</span>)</button>
+    </nav>
+  </header>
+
+  <!-- Mahsulotlar ro'yxati -->
+  <main>
+    <h1>📱 Telefonlar</h1>
+    <div id="productList" class="product-list"></div>
+  </main>
+
+  <!-- Karzinka Modal -->
+  <div id="cartModal" class="modal">
+    <div class="modal-content">
+      <span class="close" id="closeCart">&times;</span>
+      <h2>🛒 Karzinka</h2>
+      <ul id="cartItems"></ul>
+      <p><strong>Jami: $<span id="totalPrice">0</span></strong></p>
+      <button id="checkoutBtn" class="checkout-btn">✅ Buyurtma berish</button>
+
+      <!-- Buyurtma tafsiloti -->
+      <div id="orderDetails" class="order-details">
+        <h3>📦 Buyurtma Tafsiloti</h3>
+        <p><strong>ID:</strong> <span id="orderId"></span></p>
+        <ul id="orderItems"></ul>
+        <p><strong>Umumiy summa:</strong> $<span id="orderTotal"></span></p>
+        <p class="success">✅ Buyurtmangiz qabul qilindi!</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <p>📲 Biz bilan bog‘laning: 
+      <a href="https://t.me/ozod_m4" target="_blank">Telegram</a> | 
+      <a href="https://instagram.com/ozod.m4" target="_blank">Instagram</a>
+    </p>
+    <p>&copy; 2025 M4 MARKET</p>
+  </footer>
+
+  <!-- MUHIM: script eng oxirida bo‘lishi kerak -->
+  <script src="script.js"></script>
+</body>
+</html>
